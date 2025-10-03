@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Allow public read access to the guest list and allow anyone to create an RSVP
+    match /artifacts/{appId}/public/data/rsvps/{rsvpId} {
+      allow read, create: if true;
+    }
+  }
+}
