@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You're Invited! | Meesha's 3rd Birthday Party</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Short+Stack&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="sunburst-bg min-h-screen flex items-center justify-center p-4">
+
+    <!-- Cloud decorations -->
+    <div class="cloud" style="width: 200px; height: 60px; top: 10%; left: 15%;"></div>
+    <div class="cloud" style="width: 150px; height: 50px; top: 20%; right: 10%;"></div>
+    <div class="cloud" style="width: 250px; height: 70px; bottom: 15%; left: 5%;"></div>
+    <div class="cloud" style="width: 180px; height: 60px; bottom: 10%; right: 20%;"></div>
+    <div id="pumpkin-container"></div>
+
+    <main class="invitation-card max-w-lg w-full mx-auto p-6 sm:p-8 md:p-10 shadow-2xl text-center relative z-10">
+        
+        <!-- Header Section -->
+        <header class="mb-6">
+            <h2 class="text-3xl sm:text-4xl text-pink-500 tracking-wide bounce-in">Oink! Oink!</h2>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-blue-500 mt-2 bounce-in" style="animation-delay: 0.2s;">Meesha's 3rd Birthday!</h1>
+        </header>
+
+        <!-- Image Carousel -->
+        <div id="carousel" class="my-6 relative w-full max-w-xs mx-auto">
+            <div class="carousel-container overflow-hidden relative">
+                <div class="carousel-track flex transition-transform duration-500 ease-in-out w-full">
+                    <img src="images/Gemini_Generated_Image_w2hb27w2hb27w2hb.png" class="carousel-image" alt="Image 2">
+                    <img src="images/Gemini_Generated_Image_aw70taaw70taaw70.png" class="carousel-image" alt="Image 1">
+                </div>
+            </div>
+            <button id="prevBtn" class="absolute top-1/2 left-0 transform -translate-y-1/2 bg-white bg-opacity-50 rounded-full p-2 ml-2 text-gray-700 hover:bg-opacity-75">
+                &#10094;
+            </button>
+            <button id="nextBtn" class="absolute top-1/2 right-0 transform -translate-y-1/2 bg-white bg-opacity-50 rounded-full p-2 mr-2 text-gray-700 hover:bg-opacity-75">
+                &#10095;
+            </button>
+        </div>
+
+        <!-- Invitation Details -->
+        <section>
+            <p class="text-xl sm:text-2xl text-gray-700">Let's jump in muddy puddles of fun to celebrate</p>
+            
+            <div class="text-left mt-8 space-y-4 text-lg text-gray-800">
+                <!-- Date -->
+                <div class="flex items-center">
+                    <svg class="w-8 h-8 text-yellow-500 mr-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    <div>
+                        <strong class="font-bold">Nov 1st</strong><br>10:30AM
+                    </div>
+                </div>
+                <!-- Location -->
+                <div class="flex items-center">
+                    <svg class="w-8 h-8 text-green-500 mr-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    <div>
+                        <strong class="font-bold">3390 Isherwood Way, Fremont</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Halloween Costume Section -->
+        <section class="mt-8 bg-orange-100 border-2 border-dashed border-orange-400 rounded-lg p-4">
+             <h3 class="text-2xl text-orange-600 peppa-font flex items-center justify-center">
+                <svg class="w-8 h-8 mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 00-1 1v1a1 1 0 002 0V3a1 1 0 00-1-1zM4 9a1 1 0 01-1-1V7a1 1 0 012 0v1a1 1 0 01-1 1zm12 0a1 1 0 01-1-1V7a1 1 0 112 0v1a1 1 0 01-1 1zM2 15.242V18a2 2 0 002 2h12a2 2 0 002-2v-2.758a1 1 0 00-.293-.707l-1.414-1.414a1 1 0 00-1.414 0l-1.414 1.414a1 1 0 01-1.414 0l-1.414-1.414a1 1 0 00-1.414 0l-1.414 1.414a1 1 0 01-1.414 0l-1.414-1.414a1 1 0 00-1.414 0L2.293 14.535A1 1 0 002 15.242zm6-4a1 1 0 011-1h2a1 1 0 110 2H9a1 1 0 01-1-1z"/></svg>
+                A Spooky Surprise!
+            </h3>
+            <p class="mt-2 text-gray-700 text-lg">It's a Peppa Pig themed party with pumpkin carving! Pumpkins and tools will be provided! Kids are welcome to come in their Halloween costumes!</p>
+        </section>
+
+        <!-- RSVP Section -->
+        <section class="mt-10 text-left">
+            <h3 class="text-3xl text-center text-blue-500 peppa-font mb-4">Will you be there?</h3>
+            <form id="rsvp-form" class="space-y-4">
+                <div>
+                    <label for="name" class="block text-md font-medium text-gray-700">Your Name</label>
+                    <input type="text" id="name" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-pink-500 focus:border-pink-500">
+                </div>
+                <div>
+                    <label for="guests" class="block text-md font-medium text-gray-700">Number of Family Members Attending</label>
+                    <input type="number" id="guests" min="1" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-pink-500 focus:border-pink-500">
+                </div>
+                <button type="submit" class="w-full bg-pink-500 text-white font-bold py-3 px-4 rounded-lg hover:bg-pink-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-pink-500 rsvp-button">
+                    RSVP Now!
+                </button>
+            </form>
+            <div id="success-message" class="hidden mt-4 text-center bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded-lg">
+                Thank you for RSVPing! We can't wait to see you!
+            </div>
+        </section>
+        
+        <!-- Guest List Section -->
+        <section class="mt-10 text-left">
+            <h3 class="text-3xl text-center text-blue-500 peppa-font mb-4">Guest List</h3>
+            <ul id="guest-list" class="space-y-2 bg-blue-50 p-4 rounded-lg border-2 border-dashed border-blue-200">
+                <li class="text-gray-500">Loading guest list...</li>
+            </ul>
+        </section>
+
+    </main>
+    
+    <script type="module" src="script.js"></script>
+</body>
+</html>
